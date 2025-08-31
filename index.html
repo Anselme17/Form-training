@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Formulaire de test Anselme</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h1>Formulaire de test Anselme</h1>
+
+  <form action="/my-handling-form-page" method="post">
+
+  <p>
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="user_name" />
+  </p>
+
+  <p>
+    <label for="news">Suivre la newsletter:</label>
+    <input type="checkbox" id="news" name="user_news" />
+  </p>
+
+  <p>
+    <label for="justificatif">Justificatif de domicile:</label>
+    <input type="file" id="justificatif" name="user_justificatif" />
+  </p>
+  
+  <p>
+    <label for="age">Age:</label>
+    <input type="number" id="age" name="user_age">  
+  </p>
+
+  <p>
+    <label for="anniversaire">Anniversaire:</label>
+    <input type="date" id="anniversaire" name="user_birthday">  
+  </p>
+
+  <p>
+    <label for="mail">Email:</label>
+    <input type="email" id="mail" name="user_email" />
+  </p>
+  <p>
+    <label for="msg">Message:</label>
+    <textarea rows="222222222222220" cols="20" id="msg" name="user_message"> by default </textarea>
+    
+  </p>
+
+  <fieldset>
+
+    <legend>Chaussures souhaitées :</legend>
+
+    <select name="chaussure">
+      <option value="vans">Vans</option>
+      <option value="adidas">Adidas</option>
+      <option value="nike">Nike</option>
+      <option value="puma">Puma</option>
+    </select>
+  </fieldset>
+
+
+  <p>
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="user_password">
+    
+  </p>
+
+  <p class="button">
+    <button type="submit">Send your message</button>
+  </p>
+  </form>
+
+
+  </body>
+</html>
